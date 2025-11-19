@@ -1,0 +1,2429 @@
+.navbar-wrapper {
+  display: contents;
+}
+ 
+.navbar-container1 {
+  display: contents;
+}
+ 
+.navbar-navbar-interactive {
+  width: 100%;
+  display: flex;
+  padding: 0px;
+  align-items: center;
+  justify-content: space-between;
+}
+ 
+.navbar-navlink10 {
+  display: contents;
+}
+ 
+.navbar-image {
+  height: var(--dl-layout-size-small);
+  margin-left: 0px;
+  margin-bottom: 0px;
+  text-decoration: none;
+}
+ 
+.navbar-desktop-menu {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+ 
+.navbar-links1 {
+  gap: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+ 
+.navbar-navlink11 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+  text-decoration: none;
+}
+ 
+.navbar-navlink11:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-navlink11:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-button1 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+}
+ 
+.navbar-button1:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-button1:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-button2 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+}
+ 
+.navbar-button2:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-button2:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-button3 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+}
+ 
+.navbar-button3:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-button3:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-burger-menu {
+  display: none;
+}
+ 
+.navbar-icon10 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+}
+ 
+.navbar-mobile-menu {
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100vh;
+  display: none;
+  padding: 32px;
+  z-index: 100;
+  position: absolute;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #fff;
+}
+ 
+.navbar-nav {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.navbar-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--dl-layout-space-threeunits);
+  justify-content: space-between;
+}
+ 
+.navbar-navlink12 {
+  display: contents;
+}
+ 
+.navbar-logo {
+  height: 2rem;
+  text-decoration: none;
+}
+ 
+.navbar-close-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.navbar-icon12 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+}
+ 
+.navbar-container2 {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-start;
+}
+ 
+.navbar-links2 {
+  flex: 0 0 auto;
+  display: flex;
+  align-self: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.navbar-navlink13 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink14 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink15 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink16 {
+  text-decoration: none;
+}
+ 
+.navbar-links3 {
+  flex: 0 0 auto;
+  display: flex;
+  align-self: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.navbar-navlink17 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink18 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink19 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink20 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink21 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink22 {
+  text-decoration: none;
+}
+ 
+.navbar-icon14 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+  margin-right: var(--dl-layout-space-twounits);
+  text-decoration: none;
+}
+ 
+.navbar-icon16 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+  margin-right: var(--dl-layout-space-twounits);
+  text-decoration: none;
+}
+ 
+.navbar-icon18 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+  text-decoration: none;
+}
+ 
+.kombinatorika-fragment14 {
+  display: contents;
+}
+ 
+.kombinatorika-text104 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment12 {
+  display: contents;
+}
+ 
+.kombinatorika-text102 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment11 {
+  display: contents;
+}
+ 
+.kombinatorika-text101 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment10 {
+  display: contents;
+}
+ 
+.kombinatorika-text100 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment15 {
+  display: contents;
+}
+ 
+.kombinatorika-text105 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment13 {
+  display: contents;
+}
+ 
+.kombinatorika-text103 {
+  display: inline-block;
+}
+ 
+
+ 
+
+ 
+
+ 
+@media(max-width: 767px) {
+  .navbar-navbar-interactive {
+    padding-left: var(--dl-layout-space-twounits);
+    padding-right: var(--dl-layout-space-twounits);
+  }
+  .navbar-desktop-menu {
+    display: none;
+  }
+  .navbar-burger-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .navbar-icon10 {
+    margin-left: var(--dl-layout-space-unit);
+  }
+  .navbar-container2 {
+    width: 100%;
+  }
+  .navbar-links2 {
+    gap: var(--dl-layout-space-unit);
+  }
+  .navbar-navlink14 {
+    margin-left: 0;
+  }
+  .navbar-navlink15 {
+    margin-left: 0;
+  }
+  .navbar-navlink16 {
+    margin-left: 0;
+  }
+  .navbar-links3 {
+    gap: var(--dl-layout-space-unit);
+  }
+  .navbar-navlink18 {
+    margin-left: 0;
+  }
+  .navbar-navlink19 {
+    margin-left: 0;
+  }
+  .navbar-navlink20 {
+    margin-left: 0;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .navbar-navbar-interactive {
+    padding: var(--dl-layout-space-unit);
+  }
+  .navbar-mobile-menu {
+    padding: 16px;
+  }
+  .navbar-container2 {
+    gap: var(--dl-layout-space-threeunits);
+    width: 100%;
+  }
+  .navbar-links2 {
+    gap: 1;
+    width: auto;
+    height: auto;
+  }
+  .navbar-links3 {
+    gap: 1;
+    width: auto;
+    height: auto;
+  }
+}
+
+.bellow-navbar-wrapper {
+  display: contents;
+}
+ 
+.bellow-navbar-container {
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.bellow-navbar-navlink1 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink1:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink1:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink2 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink2:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink2:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink3 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink3:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink3:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink4 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink4:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink4:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink5 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink5:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink5:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink6 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink6:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink6:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.kombinatorika-fragment16 {
+  display: contents;
+}
+ 
+.kombinatorika-text106 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment18 {
+  display: contents;
+}
+ 
+.kombinatorika-text108 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment19 {
+  display: contents;
+}
+ 
+.kombinatorika-text109 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment20 {
+  display: contents;
+}
+ 
+.kombinatorika-text110 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment17 {
+  display: contents;
+}
+ 
+.kombinatorika-text107 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment21 {
+  display: contents;
+}
+ 
+.kombinatorika-text111 {
+  display: inline-block;
+}
+ 
+
+ 
+
+ 
+
+ 
+@media(max-width: 767px) {
+  .bellow-navbar-container {
+    display: none;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .bellow-navbar-container {
+    display: none;
+  }
+}
+
+.footer-wrapper {
+  display: contents;
+}
+ 
+.footer-footer1 {
+  width: 100%;
+  height: auto;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--dl-color-w7education-color7);
+}
+ 
+.footer-max-width {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-content {
+  gap: var(--dl-layout-space-fourunits);
+  width: 100%;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: var(--dl-layout-radius-radius4);
+}
+ 
+.footer-newsletter {
+  gap: 24px;
+  width: 500px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-image1 {
+  height: 2rem;
+}
+ 
+.footer-actions {
+  gap: 16px;
+  width: 100%;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-content2 {
+  fill: var(--dl-color-theme-neutral-dark);
+  color: var(--dl-color-theme-neutral-dark);
+  height: auto;
+  font-size: 12px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: "Roboto";
+  font-weight: 400;
+  line-height: 150%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.footer-links {
+  gap: var(--dl-layout-space-twounits);
+  width: 100%;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+ 
+.footer-column1 {
+  gap: var(--dl-layout-space-unit);
+  width: auto;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 300px;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-footer-links1 {
+  gap: var(--dl-layout-space-halfunit);
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-link1 {
+  text-decoration: none;
+}
+ 
+.footer-column2 {
+  gap: var(--dl-layout-space-unit);
+  width: auto;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 300px;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-footer-links2 {
+  gap: var(--dl-layout-space-halfunit);
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-link6 {
+  text-decoration: none;
+}
+ 
+.footer-link7 {
+  text-decoration: none;
+}
+ 
+.footer-link8 {
+  text-decoration: none;
+}
+ 
+.footer-link9 {
+  text-decoration: none;
+}
+ 
+.footer-link101 {
+  text-decoration: none;
+}
+ 
+.footer-link102 {
+  text-decoration: none;
+}
+ 
+.footer-column3 {
+  gap: var(--dl-layout-space-unit);
+  width: auto;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 300px;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-social-links {
+  gap: var(--dl-layout-space-halfunit);
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-link5 {
+  gap: 12px;
+  display: flex;
+  padding: 8px 0;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.footer-link13 {
+  display: contents;
+}
+ 
+.footer-icon1 {
+  text-decoration: none;
+}
+ 
+.footer-social-link1 {
+  text-decoration: none;
+}
+ 
+.footer-link14 {
+  gap: 12px;
+  display: flex;
+  padding: 8px 0;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.footer-link15 {
+  display: contents;
+}
+ 
+.footer-icon3 {
+  text-decoration: none;
+}
+ 
+.footer-social-link2 {
+  text-decoration: none;
+}
+ 
+.footer-link16 {
+  gap: 12px;
+  display: flex;
+  padding: 8px 0;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.footer-link17 {
+  display: contents;
+}
+ 
+.footer-icon5 {
+  text-decoration: none;
+}
+ 
+.footer-social-link5 {
+  text-decoration: none;
+}
+ 
+.footer-credits {
+  gap: var(--dl-layout-space-twounits);
+  width: 100%;
+  display: flex;
+  align-self: stretch;
+  margin-top: var(--dl-layout-space-unit);
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-row {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+ 
+.footer-footer-links3 {
+  gap: 24px;
+  display: flex;
+  align-items: flex-start;
+}
+ 
+.footer-link11 {
+  text-decoration: none;
+}
+ 
+.footer-link12 {
+  text-decoration: none;
+}
+ 
+.kombinatorika-fragment28 {
+  display: contents;
+}
+ 
+.kombinatorika-text247 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment22 {
+  display: contents;
+}
+ 
+.kombinatorika-text241 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment38 {
+  display: contents;
+}
+ 
+.kombinatorika-text257 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment35 {
+  display: contents;
+}
+ 
+.kombinatorika-text254 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment34 {
+  display: contents;
+}
+ 
+.kombinatorika-text253 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment26 {
+  display: contents;
+}
+ 
+.kombinatorika-text245 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment27 {
+  display: contents;
+}
+ 
+.kombinatorika-text246 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment36 {
+  display: contents;
+}
+ 
+.kombinatorika-text255 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment29 {
+  display: contents;
+}
+ 
+.kombinatorika-text248 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment25 {
+  display: contents;
+}
+ 
+.kombinatorika-text244 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment31 {
+  display: contents;
+}
+ 
+.kombinatorika-text250 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment37 {
+  display: contents;
+}
+ 
+.kombinatorika-text256 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment32 {
+  display: contents;
+}
+ 
+.kombinatorika-text251 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment33 {
+  display: contents;
+}
+ 
+.kombinatorika-text252 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment23 {
+  display: contents;
+}
+ 
+.kombinatorika-text242 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment24 {
+  display: contents;
+}
+ 
+.kombinatorika-text243 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment30 {
+  display: contents;
+}
+ 
+.kombinatorika-text249 {
+  display: inline-block;
+}
+ 
+
+ 
+
+ 
+
+ 
+@media(max-width: 991px) {
+  .footer-newsletter {
+    width: 300px;
+  }
+}
+ 
+@media(max-width: 767px) {
+  .footer-content {
+    flex-direction: column;
+  }
+  .footer-newsletter {
+    width: 100%;
+  }
+  .footer-links {
+    width: 100%;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .footer-column1 {
+    align-items: center;
+  }
+  .footer-column1-title {
+    text-align: center;
+  }
+  .footer-footer-links1 {
+    align-self: center;
+  }
+  .footer-column2 {
+    align-items: center;
+  }
+  .footer-column2-title {
+    text-align: center;
+  }
+  .footer-footer-links2 {
+    align-self: center;
+  }
+  .footer-column3 {
+    align-items: center;
+  }
+  .footer-social-link1-title {
+    text-align: center;
+  }
+  .footer-social-links {
+    align-self: center;
+  }
+  .footer-row {
+    gap: var(--dl-layout-space-unit);
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .footer-actions {
+    width: 100%;
+  }
+  .footer-links {
+    flex-direction: column;
+  }
+  .footer-column1 {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-footer-links1 {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-column2 {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-footer-links2 {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-column3 {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-social-links {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-credits {
+    gap: var(--dl-layout-space-unit);
+  }
+  .footer-row {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-footer-links3 {
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+.kombinatorika-container10 {
+  width: 100%;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-fragment10 {
+  display: contents;
+}
+ 
+.kombinatorika-text100 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment11 {
+  display: contents;
+}
+ 
+.kombinatorika-text101 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment12 {
+  display: contents;
+}
+ 
+.kombinatorika-text102 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment13 {
+  display: contents;
+}
+ 
+.kombinatorika-text103 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment14 {
+  display: contents;
+}
+ 
+.kombinatorika-text104 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment15 {
+  display: contents;
+}
+ 
+.kombinatorika-text105 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment16 {
+  display: contents;
+}
+ 
+.kombinatorika-text106 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment17 {
+  display: contents;
+}
+ 
+.kombinatorika-text107 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment18 {
+  display: contents;
+}
+ 
+.kombinatorika-text108 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment19 {
+  display: contents;
+}
+ 
+.kombinatorika-text109 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment20 {
+  display: contents;
+}
+ 
+.kombinatorika-text110 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment21 {
+  display: contents;
+}
+ 
+.kombinatorika-text111 {
+  display: inline-block;
+}
+ 
+.kombinatorika-container11 {
+  flex: 0 0 auto;
+  display: none;
+  align-items: flex-start;
+}
+ 
+.kombinatorika-navlink1 {
+  text-decoration: none;
+}
+ 
+.kombinatorika-container12 {
+  flex: 0 0 auto;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  max-width: var(--dl-layout-size-maxwidth);
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-container13 {
+  flex: 0 0 auto;
+  width: var(--dl-layout-size-xlarge);
+  display: flex;
+  flex-wrap: wrap;
+  align-self: stretch;
+  max-height: auto;
+  align-items: flex-start;
+  padding-top: var(--dl-layout-space-oneandhalfunits);
+  flex-direction: column;
+  padding-bottom: var(--dl-layout-space-oneandhalfunits);
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.kombinatorika-container14 {
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.kombinatorika-navlink2 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.kombinatorika-navlink2:hover {
+  background-color: #12171a;
+}
+ 
+.kombinatorika-navlink2:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.kombinatorika-navlink3 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.kombinatorika-navlink3:hover {
+  background-color: #12171a;
+}
+ 
+.kombinatorika-navlink3:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.kombinatorika-navlink4 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.kombinatorika-navlink4:hover {
+  background-color: #12171a;
+}
+ 
+.kombinatorika-navlink4:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.kombinatorika-navlink5 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.kombinatorika-navlink5:hover {
+  background-color: #12171a;
+}
+ 
+.kombinatorika-navlink5:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.kombinatorika-container15 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 0 0 auto;
+  width: 84%;
+  height: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.kombinatorika-text112 {
+  font-size: 48px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 700;
+}
+ 
+.kombinatorika-text113 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-container16 {
+  flex: 0 0 auto;
+  width: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text114 {
+  font-size: 38px;
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-text115 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-container17 {
+  gap: var(--dl-layout-space-unit);
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: row;
+}
+ 
+.kombinatorika-container18 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: var(--dl-layout-space-unit);
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text116 {
+  font-size: 20px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.kombinatorika-text117 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-text120 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-container19 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text121 {
+  font-size: 20px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.kombinatorika-text122 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-text125 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-container20 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 0 0 auto;
+  width: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text126 {
+  font-size: 38px;
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-text127 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-container21 {
+  gap: var(--dl-layout-space-unit);
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: row;
+}
+ 
+.kombinatorika-container22 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: var(--dl-layout-space-unit);
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text128 {
+  font-size: 25px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.kombinatorika-text129 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-image10 {
+  width: auto;
+  height: 100px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-text130 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-container23 {
+  gap: var(--dl-layout-space-unit);
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.kombinatorika-text135 {
+  font-size: 25px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.kombinatorika-container24 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: row;
+}
+ 
+.kombinatorika-container25 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: var(--dl-layout-space-unit);
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text136 {
+  font-size: 20px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.kombinatorika-text137 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-text140 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-image11 {
+  width: auto;
+  height: 70px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-text141 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-image12 {
+  width: auto;
+  height: 85px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-container26 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text142 {
+  font-size: 20px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.kombinatorika-text143 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-image13 {
+  width: auto;
+  height: 110px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-text146 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-text148 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-image14 {
+  width: auto;
+  height: 114px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-container27 {
+  gap: var(--dl-layout-space-unit);
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: row;
+}
+ 
+.kombinatorika-container28 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: var(--dl-layout-space-unit);
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text151 {
+  font-size: 25px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.kombinatorika-text152 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-text153 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-image15 {
+  width: auto;
+  height: 100px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-text154 {
+  width: auto;
+  margin-top: var(--dl-layout-space-halfunit);
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.kombinatorika-image16 {
+  width: auto;
+  height: 80px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-container29 {
+  gap: var(--dl-layout-space-unit);
+  flex: 1;
+  width: 100%;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.kombinatorika-text155 {
+  font-size: 38px;
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-image17 {
+  width: auto;
+  height: 250px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-container30 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  padding: var(--dl-layout-space-twounits);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  align-items: flex-start;
+  border-radius: var(--dl-layout-radius-inputradius);
+  flex-direction: column;
+  background-color: var(--dl-color-w7education-color7);
+}
+ 
+.kombinatorika-text156 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-text157 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-text173 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-text177 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-text181 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-text185 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-container31 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  padding: var(--dl-layout-space-twounits);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  align-items: flex-start;
+  border-radius: var(--dl-layout-radius-inputradius);
+  flex-direction: column;
+  background-color: var(--dl-color-w7education-color3);
+}
+ 
+.kombinatorika-text189 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-container32 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+ 
+.kombinatorika-container33 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.kombinatorika-container34 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: auto;
+  margin-right: var(--dl-layout-space-unit);
+  flex-direction: column;
+}
+ 
+.kombinatorika-text191 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-container35 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.kombinatorika-container36 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: auto;
+  margin-right: var(--dl-layout-space-unit);
+  flex-direction: column;
+}
+ 
+.kombinatorika-text204 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-image18 {
+  width: auto;
+  height: 79px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-text211 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-container37 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+ 
+.kombinatorika-container38 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.kombinatorika-container39 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: auto;
+  margin-right: var(--dl-layout-space-unit);
+  flex-direction: column;
+}
+ 
+.kombinatorika-text213 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-image19 {
+  width: auto;
+  height: 117px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-text220 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-container40 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.kombinatorika-container41 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: auto;
+  margin-right: var(--dl-layout-space-unit);
+  flex-direction: column;
+}
+ 
+.kombinatorika-text222 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-image20 {
+  width: auto;
+  height: var(--dl-layout-size-medium);
+  object-fit: cover;
+}
+ 
+.kombinatorika-text237 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-container42 {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+ 
+.kombinatorika-container43 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.kombinatorika-container44 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: auto;
+  margin-right: var(--dl-layout-space-unit);
+  flex-direction: column;
+}
+ 
+.kombinatorika-text239 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-image21 {
+  flex: 1;
+  width: 807px;
+  height: 513px;
+  object-fit: cover;
+}
+ 
+.kombinatorika-text240 {
+  font-family: "League Spartan";
+}
+ 
+.kombinatorika-fragment22 {
+  display: contents;
+}
+ 
+.kombinatorika-text241 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment23 {
+  display: contents;
+}
+ 
+.kombinatorika-text242 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment24 {
+  display: contents;
+}
+ 
+.kombinatorika-text243 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment25 {
+  display: contents;
+}
+ 
+.kombinatorika-text244 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment26 {
+  display: contents;
+}
+ 
+.kombinatorika-text245 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment27 {
+  display: contents;
+}
+ 
+.kombinatorika-text246 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment28 {
+  display: contents;
+}
+ 
+.kombinatorika-text247 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment29 {
+  display: contents;
+}
+ 
+.kombinatorika-text248 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment30 {
+  display: contents;
+}
+ 
+.kombinatorika-text249 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment31 {
+  display: contents;
+}
+ 
+.kombinatorika-text250 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment32 {
+  display: contents;
+}
+ 
+.kombinatorika-text251 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment33 {
+  display: contents;
+}
+ 
+.kombinatorika-text252 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment34 {
+  display: contents;
+}
+ 
+.kombinatorika-text253 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment35 {
+  display: contents;
+}
+ 
+.kombinatorika-text254 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment36 {
+  display: contents;
+}
+ 
+.kombinatorika-text255 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment37 {
+  display: contents;
+}
+ 
+.kombinatorika-text256 {
+  display: inline-block;
+}
+ 
+.kombinatorika-fragment38 {
+  display: contents;
+}
+ 
+.kombinatorika-text257 {
+  display: inline-block;
+}
+ 
+.kombinatorika-link {
+  display: contents;
+}
+ 
+.kombinatorika-container45 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.kombinatorika-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.kombinatorika-text258 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+ 
+@media(max-width: 991px) {
+  .kombinatorika-text115 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text117 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text120 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text122 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text125 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text127 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text129 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text130 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-container24 {
+    flex-wrap: wrap;
+  }
+  .kombinatorika-text137 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text140 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text141 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text143 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text146 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text147 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text149 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text150 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-container28 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-text152 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text153 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text154 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-container33 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-container35 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-container38 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-image19 {
+    width: auto;
+    height: 86px;
+  }
+  .kombinatorika-container40 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-image20 {
+    width: auto;
+    height: 69px;
+  }
+  .kombinatorika-container43 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-image21 {
+    width: auto;
+    height: 86px;
+  }
+}
+ 
+@media(max-width: 767px) {
+  .kombinatorika-container11 {
+    width: 100%;
+    display: flex;
+    background-color: var(--dl-color-w7education-color5);
+  }
+  .kombinatorika-navlink1 {
+    fill: var(--dl-color-w7education-color3);
+    color: var(--dl-color-w7education-color3);
+    font-style: normal;
+    font-family: League Spartan;
+    font-weight: 400;
+    padding-top: 4px;
+    border-width: 0px;
+    border-radius: 0px;
+    padding-bottom: 0px;
+    background-color: transparent;
+  }
+  .kombinatorika-container13 {
+    display: none;
+  }
+  .kombinatorika-container15 {
+    width: 100%;
+  }
+  .kombinatorika-image10 {
+    height: 85px;
+  }
+  .kombinatorika-image15 {
+    height: 85px;
+  }
+  .kombinatorika-container32 {
+    flex-direction: column;
+  }
+  .kombinatorika-container37 {
+    flex-direction: column;
+  }
+  .kombinatorika-image19 {
+    width: 416px;
+    height: 125px;
+  }
+  .kombinatorika-container42 {
+    flex-direction: column;
+  }
+  .kombinatorika-image21 {
+    width: 416px;
+    height: 125px;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .kombinatorika-container13 {
+    display: none;
+  }
+  .kombinatorika-text113 {
+    width: 100%;
+  }
+  .kombinatorika-text129 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-image10 {
+    height: 70px;
+  }
+  .kombinatorika-text152 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-text153 {
+    font-family: League Spartan;
+  }
+  .kombinatorika-image15 {
+    height: 70px;
+  }
+  .kombinatorika-image17 {
+    width: auto;
+    height: 110px;
+  }
+  .kombinatorika-container31 {
+    flex: 1;
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+  .kombinatorika-container32 {
+    width: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  .kombinatorika-container34 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-container36 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-container37 {
+    flex: 1;
+    width: 100%;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  .kombinatorika-container39 {
+    flex: 1;
+    flex-wrap: wrap;
+    max-width: 100%;
+    margin-right: 0px;
+  }
+  .kombinatorika-text212 {
+    width: 100%;
+  }
+  .kombinatorika-text213 {
+    align-self: stretch;
+  }
+  .kombinatorika-container41 {
+    flex: 1;
+    flex-wrap: wrap;
+  }
+  .kombinatorika-container42 {
+    width: auto;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  .kombinatorika-container43 {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  .kombinatorika-container44 {
+    gap: 0;
+    flex: 1;
+    flex-wrap: wrap;
+    align-items: stretch;
+    margin-right: 0px;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .kombinatorika-text239 {
+    align-self: stretch;
+  }
+}

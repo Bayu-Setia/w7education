@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Kombinatorika - 12 Soal</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+    }
+    .quiz-container {
+        max-width: 800px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .question {
+        margin-bottom: 20px;
+        padding: 15px;
+        border-radius: 8px;
+        background: #fafafa;
+        border-left: 5px solid #3b82f6;
+    }
+    .options div {
+        margin: 8px 0;
+    }
+    button {
+        margin-top: 8px;
+        padding: 10px 15px;
+        background: #3b82f6;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    button:hover {
+        background: #2563eb;
+    }
+    .feedback {
+        margin-top: 10px;
+        padding: 10px;
+        background: #e8f0fe;
+        border-left: 4px solid #2563eb;
+        border-radius: 5px;
+    }
+    pre {
+        background: #1e1e1e;
+        color: #d4d4d4;
+        padding: 15px;
+        border-radius: 8px;
+        overflow-x: auto;
+    }
+</style>
+</head>
+<body>
+
+<h1>Quiz Kombinatorika – 12 Soal</h1>
+<div class="quiz-container" id="quiz"></div>
+
+<h2>JSON Bank Soal (Siap Impor)</h2>
+<pre id="jsonOutput"></pre>
+
+<script>
+const questions = [
+    {
+        id: 1,
+        level: "mudah",
+        question: "Berapa banyak cara menyusun huruf A, B, C?",
+        options: ["3", "4", "5", "6"],
+        answerIndex: 3,
+        feedback: {
+            correct: "Betul! Permutasi 3 elemen = 3! = 6.",
+            wrong: "Ingat: jumlah susunan = n!. Hitung 3! = 6."
+        }
+    },
+    {
+        id: 2,
+        level: "mudah",
+        question: "Dari 5 siswa, berapa banyak cara memilih 2 orang sebagai wakil kelas?",
+        options: ["5", "10", "15", "20"],
+        answerIndex: 1,
+        feedback: {
+            correct: "Benar! C(5,2) = 10.",
+            wrong: "Gunakan rumus kombinasi: C(n, r) = n! / (r!(n-r)!)."
+        }
+    },
+    {
+        id: 3,
+        level: "mudah",
+        question: "Berapa nilai 4! ?",
+        options: ["12", "16", "20", "24"],
+        answerIndex: 3,
+        feedback: {
+            correct: "Ya! 4×3×2×1 = 24.",
+            wrong: "Faktorial berarti mengalikan turun dari n sampai 1."
+        }
+    },
+    {
+        id: 4,
+        level: "sedang",
+        question: "Dari 7 orang, berapa banyak cara memilih ketua dan wakil ketua?",
+        options: ["21", "42", "56", "72"],
+        answerIndex: 1,
+        feedback: {
+            correct: "Tepat! P(7,2) = 7×6 = 42.",
+            wrong: "Ini permutasi, karena posisi ketua & wakil berbeda."
+        }
+    },
+    {
+        id: 5,
+        level: "sedang",
+        question: "C(8,3) bernilai…",
+        options: ["36", "48", "56", "64"],
+        answerIndex: 2,
+        feedback: {
+            correct: "Benar! C(8,3) = 56.",
+            wrong: "Hitung dengan C(8,3) = 8×7×6 / 3×2×1."
+        }
+    },
+    {
+        id: 6,
+        level: "sedang",
+        question: "Jika sebuah klub punya 6 kandidat, berapa banyak susunan 3 pengurus (tanpa posisi)?",
+        options: ["18", "20", "30", "40"],
+        answerIndex: 2,
+        feedback: {
+            correct: "Ya! C(6,3) = 20.",
+            wrong: "Susunan tanpa posisi → gunakan kombinasi."
+        }
+    },
+    {
+        id: 7,
+        level: "sedang",
+        question: "Berapa banyak cara menyusun 5 orang dalam satu baris?",
+        options: ["24", "60", "80", "120"],
+        answerIndex: 3,
+        feedback: {
+            correct: "Betul! 5! = 120.",
+            wrong: "Ingat permutasi n! untuk menyusun n elemen."
+        }
+    },
+    {
+        id: 8,
+        level: "sulit",
+        question: "Dari 10 orang, berapa banyak cara memilih 4 orang dan mengurutkannya?",
+        options: ["720", "1200", "5040", "10 080"],
+        answerIndex: 3,
+        feedback: {
+            correct: "Benar! P(10,4) = 10×9×8×7 = 5040.",
+            wrong: "Gunakan permutasi: P(n,r) = n!/(n-r)!"
+        }
+    },
+    {
+        id: 9,
+        level: "sulit",
+        question: "C(12,2) bernilai…",
+        options: ["54", "60", "66", "72"],
+        answerIndex: 2,
+        feedback: {
+            correct: "Benar! C(12,2) = 66.",
+            wrong: "Gunakan rumus kombinasi sederhana: n(n-1)/2."
+        }
+    },
+    {
+        id: 10,
+        level: "sulit",
+        question: "Jumlah kata berbeda dari huruf A, A, B, C adalah…",
+        options: ["12", "18", "24", "36"],
+        answerIndex: 0,
+        feedback: {
+            correct: "Tepat! 4! / 2! = 12.",
+            wrong: "Ada huruf ganda → gunakan permutasi multiset."
+        }
+    },
+    {
+        id: 11,
+        level: "sulit",
+        question: "Berapakah C(9,4) ?",
+        options: ["105", "120", "126", "144"],
+        answerIndex: 2,
+        feedback: {
+            correct: "Ya! C(9,4) = 126.",
+            wrong: "Gunakan rumus: 9×8×7×6 / 4×3×2×1."
+        }
+    },
+    {
+        id: 12,
+        level: "sulit",
+        question: "Dari 8 orang, berapa banyak cara memilih 2 orang menjadi pasangan (tanpa urutan)?",
+        options: ["10", "12", "14", "28"],
+        answerIndex: 3,
+        feedback: {
+            correct: "Benar! C(8,2) = 28.",
+            wrong: "Ini kombinasi pasangan → gunakan C(n,2)."
+        }
+    }
+];
+
+function renderQuiz() {
+    const container = document.getElementById("quiz");
+    questions.forEach((q, index) => {
+        const div = document.createElement("div");
+        div.className = "question";
+        div.innerHTML = `
+            <b>${index + 1}. (${q.level})</b> ${q.question}
+            <div class="options">
+                ${q.options.map((opt, i) =>
+                    `<div><input type="radio" name="q${q.id}" value="${i}"> ${opt}</div>`
+                ).join("")}
+            </div>
+            <button onclick="checkAnswer(${q.id})">Periksa Jawaban</button>
+            <div id="feedback-${q.id}" class="feedback" style="display:none"></div>
+        `;
+        container.appendChild(div);
+    });
+
+    document.getElementById("jsonOutput").textContent = JSON.stringify(questions, null, 2);
+}
+
+function checkAnswer(id) {
+    const q = questions.find(x => x.id === id);
+    const selected = document.querySelector(`input[name="q${id}"]:checked`);
+    const feedbackBox = document.getElementById(`feedback-${id}`);
+
+    if (!selected) {
+        feedbackBox.style.display = "block";
+        feedbackBox.textContent = "Pilih jawaban dulu!";
+        return;
+    }
+
+    const choice = parseInt(selected.value);
+
+    feedbackBox.style.display = "block";
+
+    if (choice === q.answerIndex) {
+        feedbackBox.textContent = q.feedback.correct;
+    } else {
+        feedbackBox.textContent = q.feedback.wrong;
+    }
+}
+
+renderQuiz();
+</script>
+
+</body>
+</html>

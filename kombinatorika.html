@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>kombinatorika - W7education</title>
+    <meta property="og:title" content="kombinatorika - W7education" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta property="twitter:card" content="summary_large_image" />
+
+    <style data-tag="reset-style-sheet">
+      html {  line-height: 1.15;}body {  margin: 0;}* {  box-sizing: border-box;  border-width: 0;  border-style: solid;  -webkit-font-smoothing: antialiased;}p,li,ul,pre,div,h1,h2,h3,h4,h5,h6,figure,blockquote,figcaption {  margin: 0;  padding: 0;}button {  background-color: transparent;}button,input,optgroup,select,textarea {  font-family: inherit;  font-size: 100%;  line-height: 1.15;  margin: 0;}button,select {  text-transform: none;}button,[type="button"],[type="reset"],[type="submit"] {  -webkit-appearance: button;  color: inherit;}button::-moz-focus-inner,[type="button"]::-moz-focus-inner,[type="reset"]::-moz-focus-inner,[type="submit"]::-moz-focus-inner {  border-style: none;  padding: 0;}button:-moz-focus,[type="button"]:-moz-focus,[type="reset"]:-moz-focus,[type="submit"]:-moz-focus {  outline: 1px dotted ButtonText;}a {  color: inherit;  text-decoration: inherit;}pre {  white-space: normal;}input {  padding: 2px 4px;}img {  display: block;}details {  display: block;  margin: 0;  padding: 0;}summary::-webkit-details-marker {  display: none;}[data-thq="accordion"] [data-thq="accordion-content"] {  max-height: 0;  overflow: hidden;  transition: max-height 0.3s ease-in-out;  padding: 0;}[data-thq="accordion"] details[data-thq="accordion-trigger"][open] + [data-thq="accordion-content"] {  max-height: 1000vh;}details[data-thq="accordion-trigger"][open] summary [data-thq="accordion-icon"] {  transform: rotate(180deg);}html { scroll-behavior: smooth  }
+    </style>
+    <style data-tag="default-style-sheet">
+      html {
+        font-family: Inter;
+        font-size: 16px;
+      }
+
+      body {
+        font-weight: 400;
+        font-style:normal;
+        text-decoration: none;
+        text-transform: none;
+        letter-spacing: normal;
+        line-height: 1.15;
+        color: var(--dl-color-theme-neutral-dark);
+        background: var(--dl-color-theme-neutral-light);
+
+        fill: var(--dl-color-theme-neutral-dark);
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/animate.css@4.1.1/animate.css"
+    />
+    <link
+      rel="shortcut icon"
+      href="public/w7logofavicon.png"
+      type="icon/png"
+      sizes="32x32"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+      data-tag="font"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@teleporthq/teleport-custom-scripts/dist/style.css"
+    />
+  </head>
+  <body>
+    <link rel="stylesheet" href="./style.css" />
+    <div>
+      <link href="./kombinatorika.css" rel="stylesheet" />
+
+      <div class="kombinatorika-container10">
+        <navbar-wrapper class="navbar-wrapper">
+          <!--Navbar component-->
+          <div class="navbar-container1 navbar">
+            <header data-thq="thq-navbar" class="navbar-navbar-interactive">
+              <a href="index.html" class="navbar-navlink10">
+                <img
+                  alt="logo"
+                  src="public/LogoFolder/w7educationshorted2-200h.png"
+                  class="navbar-image"
+                />
+              </a>
+              <div data-thq="thq-navbar-nav" class="navbar-desktop-menu">
+                <nav class="navbar-links1">
+                  <a href="index.html" class="navbar-navlink11 button">
+                    <span>
+                      <fragment class="home-fragment12">
+                        <span class="home-text12">Home</span>
+                      </fragment>
+                    </span>
+                  </a>
+                  <a href="index.html" class="navbar-button1 button">
+                    <span>
+                      <fragment class="home-fragment13">
+                        <span class="home-text13">About</span>
+                      </fragment>
+                    </span>
+                  </a>
+                  <a href="index.html" class="navbar-button2 button">
+                    <span>
+                      <fragment class="home-fragment14">
+                        <span class="home-text14">Contact</span>
+                      </fragment>
+                    </span>
+                  </a>
+                  <a href="index.html" class="navbar-button3 button">
+                    <span>
+                      <fragment class="home-fragment15">
+                        <span class="home-text15">Tell Us</span>
+                      </fragment>
+                    </span>
+                  </a>
+                </nav>
+              </div>
+              <div data-thq="thq-burger-menu" class="navbar-burger-menu">
+                <svg viewBox="0 0 1024 1024" class="navbar-icon10">
+                  <path
+                    d="M128 554.667h768c23.552 0 42.667-19.115 42.667-42.667s-19.115-42.667-42.667-42.667h-768c-23.552 0-42.667 19.115-42.667 42.667s19.115 42.667 42.667 42.667zM128 298.667h768c23.552 0 42.667-19.115 42.667-42.667s-19.115-42.667-42.667-42.667h-768c-23.552 0-42.667 19.115-42.667 42.667s19.115 42.667 42.667 42.667zM128 810.667h768c23.552 0 42.667-19.115 42.667-42.667s-19.115-42.667-42.667-42.667h-768c-23.552 0-42.667 19.115-42.667 42.667s19.115 42.667 42.667 42.667z"
+                  ></path>
+                </svg>
+              </div>
+              <div data-thq="thq-mobile-menu" class="navbar-mobile-menu">
+                <div class="navbar-nav">
+                  <div class="navbar-top">
+                    <a href="index.html" class="navbar-navlink12">
+                      <img
+                        alt="image"
+                        src="public/LogoFolder/w7educationlogoshorted-1500h.png"
+                        class="navbar-logo"
+                      />
+                    </a>
+                    <div data-thq="thq-close-menu" class="navbar-close-menu">
+                      <svg viewBox="0 0 1024 1024" class="navbar-icon12">
+                        <path
+                          d="M810 274l-238 238 238 238-60 60-238-238-238 238-60-60 238-238-238-238 60-60 238 238 238-238z"
+                        ></path>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="navbar-container2">
+                    <nav class="navbar-links2">
+                      <a href="index.html" class="navbar-navlink13">Home</a>
+                      <a href="index.html" class="navbar-navlink14">About Us</a>
+                      <a href="index.html" class="navbar-navlink15">Contact</a>
+                      <a href="index.html" class="navbar-navlink16">
+                        Contribute
+                      </a>
+                    </nav>
+                    <nav class="navbar-links3">
+                      <a href="matematika.html" class="navbar-navlink17">
+                        Matematika
+                      </a>
+                      <a href="fisika.html" class="navbar-navlink18">
+                        Fisika
+                      </a>
+                      <a href="kimia.html" class="navbar-navlink19">
+                        Kimia
+                      </a>
+                      <a href="biologi.html" class="navbar-navlink20">
+                        Biologi
+                      </a>
+                      <a href="bahasaindonesia.html" class="navbar-navlink21">
+                        <fragment class="home-fragment10">
+                          <span class="home-text10">Bahasa Indonesia</span>
+                        </fragment>
+                      </a>
+                      <a href="bahasainggris.html" class="navbar-navlink22">
+                        <fragment class="home-fragment11">
+                          <span class="home-text11">Bahasa Inggris</span>
+                        </fragment>
+                      </a>
+                    </nav>
+                  </div>
+                </div>
+                <div>
+                  <a
+                    href="https://x.com"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <svg
+                      viewBox="0 0 950.8571428571428 1024"
+                      class="navbar-icon14"
+                    >
+                      <path
+                        d="M925.714 233.143c-25.143 36.571-56.571 69.143-92.571 95.429 0.571 8 0.571 16 0.571 24 0 244-185.714 525.143-525.143 525.143-104.571 0-201.714-30.286-283.429-82.857 14.857 1.714 29.143 2.286 44.571 2.286 86.286 0 165.714-29.143 229.143-78.857-81.143-1.714-149.143-54.857-172.571-128 11.429 1.714 22.857 2.857 34.857 2.857 16.571 0 33.143-2.286 48.571-6.286-84.571-17.143-148-91.429-148-181.143v-2.286c24.571 13.714 53.143 22.286 83.429 23.429-49.714-33.143-82.286-89.714-82.286-153.714 0-34.286 9.143-65.714 25.143-93.143 90.857 112 227.429 185.143 380.571 193.143-2.857-13.714-4.571-28-4.571-42.286 0-101.714 82.286-184.571 184.571-184.571 53.143 0 101.143 22.286 134.857 58.286 41.714-8 81.714-23.429 117.143-44.571-13.714 42.857-42.857 78.857-81.143 101.714 37.143-4 73.143-14.286 106.286-28.571z"
+                      ></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/spacezehn/"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <svg
+                      viewBox="0 0 877.7142857142857 1024"
+                      class="navbar-icon16"
+                    >
+                      <path
+                        d="M585.143 512c0-80.571-65.714-146.286-146.286-146.286s-146.286 65.714-146.286 146.286 65.714 146.286 146.286 146.286 146.286-65.714 146.286-146.286zM664 512c0 124.571-100.571 225.143-225.143 225.143s-225.143-100.571-225.143-225.143 100.571-225.143 225.143-225.143 225.143 100.571 225.143 225.143zM725.714 277.714c0 29.143-23.429 52.571-52.571 52.571s-52.571-23.429-52.571-52.571 23.429-52.571 52.571-52.571 52.571 23.429 52.571 52.571zM438.857 152c-64 0-201.143-5.143-258.857 17.714-20 8-34.857 17.714-50.286 33.143s-25.143 30.286-33.143 50.286c-22.857 57.714-17.714 194.857-17.714 258.857s-5.143 201.143 17.714 258.857c8 20 17.714 34.857 33.143 50.286s30.286 25.143 50.286 33.143c57.714 22.857 194.857 17.714 258.857 17.714s201.143 5.143 258.857-17.714c20-8 34.857-17.714 50.286-33.143s25.143-30.286 33.143-50.286c22.857-57.714 17.714-194.857 17.714-258.857s5.143-201.143-17.714-258.857c-8-20-17.714-34.857-33.143-50.286s-30.286-25.143-50.286-33.143c-57.714-22.857-194.857-17.714-258.857-17.714zM877.714 512c0 60.571 0.571 120.571-2.857 181.143-3.429 70.286-19.429 132.571-70.857 184s-113.714 67.429-184 70.857c-60.571 3.429-120.571 2.857-181.143 2.857s-120.571 0.571-181.143-2.857c-70.286-3.429-132.571-19.429-184-70.857s-67.429-113.714-70.857-184c-3.429-60.571-2.857-120.571-2.857-181.143s-0.571-120.571 2.857-181.143c3.429-70.286 19.429-132.571 70.857-184s113.714-67.429 184-70.857c60.571-3.429 120.571-2.857 181.143-2.857s120.571-0.571 181.143 2.857c70.286 3.429 132.571 19.429 184 70.857s67.429 113.714 70.857 184c3.429 60.571 2.857 120.571 2.857 181.143z"
+                      ></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://facebook.com"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                  >
+                    <svg
+                      viewBox="0 0 602.2582857142856 1024"
+                      class="navbar-icon18"
+                    >
+                      <path
+                        d="M548 6.857v150.857h-89.714c-70.286 0-83.429 33.714-83.429 82.286v108h167.429l-22.286 169.143h-145.143v433.714h-174.857v-433.714h-145.714v-169.143h145.714v-124.571c0-144.571 88.571-223.429 217.714-223.429 61.714 0 114.857 4.571 130.286 6.857z"
+                      ></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </header>
+          </div>
+        </navbar-wrapper>
+        <bellow-navbar-wrapper class="bellow-navbar-wrapper">
+          <!--BellowNavbar component-->
+          <div class="bellow-navbar-container bellow-navbar">
+            <a href="matematika.html" class="bellow-navbar-navlink1 button">
+              <span>
+                <fragment class="home-fragment16">
+                  <span class="home-text16">Matematika</span>
+                </fragment>
+              </span>
+            </a>
+            <a href="fisika.html" class="bellow-navbar-navlink2 button">
+              <span>
+                <fragment class="home-fragment17">
+                  <span class="home-text17">Fisika</span>
+                </fragment>
+              </span>
+            </a>
+            <a href="kimia.html" class="bellow-navbar-navlink3 button">
+              <span>
+                <fragment class="home-fragment18">
+                  <span class="home-text18">Kimia</span>
+                </fragment>
+              </span>
+            </a>
+            <a href="biologi.html" class="bellow-navbar-navlink4 button">
+              <span>
+                <fragment class="home-fragment19">
+                  <span class="home-text19">Biologi</span>
+                </fragment>
+              </span>
+            </a>
+            <a href="bahasaindonesia.html" class="bellow-navbar-navlink5 button">
+              <span>
+                <fragment class="home-fragment20">
+                  <span class="home-text20">Bahasa Indonesia</span>
+                </fragment>
+              </span>
+            </a>
+            <a href="bahasainggris.html" class="bellow-navbar-navlink6 button">
+              <span>
+                <fragment class="home-fragment21">
+                  <span class="home-text21">Bahasa Inggris</span>
+                </fragment>
+              </span>
+            </a>
+          </div>
+        </bellow-navbar-wrapper>
+        <div class="kombinatorika-container11">
+          <a href="matematika.html" class="kombinatorika-navlink1 button">
+            Back to list
+          </a>
+        </div>
+        <div class="kombinatorika-container12">
+          <div class="kombinatorika-container13">
+            <div class="kombinatorika-container14">
+              <a
+                href="home-sub-bab.html"
+                class="kombinatorika-navlink2 button"
+              >
+                Bangun Ruang
+              </a>
+              <a
+                href="geometriruang.html"
+                class="kombinatorika-navlink3 button"
+              >
+                Geometri Ruang
+              </a>
+              <a
+                href="statistika.html"
+                class="kombinatorika-navlink4 button"
+              >
+                Statistika
+              </a>
+              <a
+                href="kombinatorika.html"
+                class="kombinatorika-navlink5 button"
+              >
+                Kombinatorika
+              </a>
+            </div>
+          </div>
+          <div class="kombinatorika-container15">
+            <h1 class="kombinatorika-text112">Kombinatorika</h1>
+            <span class="kombinatorika-text113">
+              Selamat datang di dunia Kombinatorika! Bidang matematika ini
+              mempelajari cara menghitung, mengatur, dan memilih objek. Intinya,
+              kombinatorika adalah seni menghitung kemungkinan tanpa harus
+              menghitung satu per satu. Ini adalah dasar penting dalam ilmu
+              komputer, statistika, dan teori probabilitas.
+            </span>
+            <div class="kombinatorika-container16">
+              <h1 class="kombinatorika-text114">Konsep Dasar Kombinatorika</h1>
+              <span class="kombinatorika-text115">
+                Dua prinsip dasar yang menjadi pondasi dari semua perhitungan
+                kombinatorik adalah:
+              </span>
+              <div class="kombinatorika-container17">
+                <div class="kombinatorika-container18">
+                  <h1 class="kombinatorika-text116">
+                    1. Prinsip Penjumlahan (Addition Principle)
+                  </h1>
+                  <span class="kombinatorika-text117">
+                    <span>
+                      Jika suatu kejadian dapat terjadi dalam m cara, dan
+                      kejadian lain dapat terjadi dalam n cara, di mana kedua
+                      kejadian tersebut tidak dapat terjadi secara bersamaan
+                      (saling lepas), maka total cara kedua kejadian tersebut
+                      dapat terjadi adalah m + n cara.
+                    </span>
+                    <br />
+                  </span>
+                  <span class="kombinatorika-text120">
+                    Contoh: Anda ingin memilih menu makan siang. Anda memiliki 3
+                    pilihan makanan utama (Nasi Goreng, Mie Ayam, Soto) ATAU 2
+                    pilihan minuman ringan (Es Teh, Es Jeruk). Total pilihan
+                    yang Anda miliki adalah 3 + 2 = 5 pilihan.
+                  </span>
+                </div>
+                <div class="kombinatorika-container19">
+                  <h1 class="kombinatorika-text121">
+                    2. Prinsip Perkalian (Multiplication Principle)
+                  </h1>
+                  <span class="kombinatorika-text122">
+                    <span>
+                      Jika suatu prosedur dapat dipecah menjadi serangkaian
+                      tugas (langkah), di mana tugas pertama dapat dilakukan
+                      dalam n_1 cara, tugas kedua dalam n_2 cara, dan
+                      seterusnya, maka total cara untuk melakukan seluruh
+                      prosedur adalah n1 x n2 x ... x nk cara.
+                    </span>
+                    <br />
+                  </span>
+                  <span class="kombinatorika-text125">
+                    Contoh: Anda ingin membuat kombinasi pakaian dari 3 kemeja,
+                    2 celana, dan 4 pasang sepatu. Total kombinasi pakaian yang
+                    berbeda adalah $3 \times 2 \times 4 = 24$ cara.
+                  </span>
+                </div>
+              </div>
+            </div>
+            <div class="kombinatorika-container20">
+              <h1 class="kombinatorika-text126">Inti Kombinatorika</h1>
+              <span class="kombinatorika-text127">
+                Setelah memahami prinsip dasar, kita masuk ke tiga alat utama
+                dalam kombinatorika: Permutasi, Kombinasi, dan Faktorial.
+              </span>
+              <div class="kombinatorika-container21">
+                <div class="kombinatorika-container22">
+                  <h1 class="kombinatorika-text128">1. Faktorial (n!)</h1>
+                  <span class="kombinatorika-text129">
+                    Faktorial dari bilangan bulat non-negatif n, dilambangkan
+                    dengan n!, adalah hasil kali dari semua bilangan bulat
+                    positif yang kurang dari atau sama dengan n.
+                  </span>
+                  <img
+                    alt="image"
+                    src="public/foldermatematika/folderkombinatorika/faktorialkombin-200h.png"
+                    class="kombinatorika-image10"
+                  />
+                  <span class="kombinatorika-text130">
+                    <span>Definisi khusus: 0! = 1</span>
+                    <br />
+                    <br />
+                    <span>Contoh: 4! = 4 x 3 x 2 x 1 = 24.</span>
+                  </span>
+                </div>
+              </div>
+              <div class="kombinatorika-container23">
+                <h1 class="kombinatorika-text135">2. Permutasi</h1>
+                <div class="kombinatorika-container24">
+                  <div class="kombinatorika-container25">
+                    <h1 class="kombinatorika-text136">Permutasi</h1>
+                    <span class="kombinatorika-text137">
+                      <span>
+                        Permutasi adalah cara menyusun atau mengatur objek dalam
+                        urutan tertentu. Urutan itu PENTING.
+                      </span>
+                      <br />
+                    </span>
+                    <span class="kombinatorika-text140">
+                      Permutasi n objek yang diambil r pada satu waktu. Ini
+                      adalah jumlah cara untuk menyusun r objek dari total n
+                      objek yang tersedia, di mana urutan menjadi pertimbangan.
+                    </span>
+                    <img
+                      alt="image"
+                      src="public/foldermatematika/folderkombinatorika/permutasikombin-200h.png"
+                      class="kombinatorika-image11"
+                    />
+                    <span class="kombinatorika-text141">
+                      Contoh: Berapa banyak cara menyusun 3 pemenang (Juara 1,
+                      2, 3) dari 10 peserta?
+                    </span>
+                    <img
+                      alt="image"
+                      src="public/foldermatematika/folderkombinatorika/contohpermutasikombin-200h.png"
+                      class="kombinatorika-image12"
+                    />
+                  </div>
+                  <div class="kombinatorika-container26">
+                    <h1 class="kombinatorika-text142">
+                      Permutasi dengan Objek yang Sama
+                    </h1>
+                    <span class="kombinatorika-text143">
+                      <span>
+                        Jika dalam kumpulan n objek terdapat n1 objek jenis 1
+                        yang identik, n2 objek jenis 2 yang identik, dan
+                        seterusnya, maka jumlah permutasi yang berbeda adalah:
+                      </span>
+                      <br />
+                    </span>
+                    <img
+                      alt="image"
+                      src="public/foldermatematika/folderkombinatorika/permutasiobjeksama-200h.png"
+                      class="kombinatorika-image13"
+                    />
+                    <span class="kombinatorika-text146">
+                      <span class="kombinatorika-text147">
+                        Contoh: Berapa banyak susunan huruf berbeda yang bisa
+                        dibuat dari kata "MISSISSIPPI"?
+                      </span>
+                      <br class="kombinatorika-text148" />
+                      <br class="kombinatorika-text149" />
+                      <span class="kombinatorika-text150">
+                        (M=1, I=4, S=4, P=2, total $n=11$)
+                      </span>
+                    </span>
+                    <img
+                      alt="image"
+                      src="public/foldermatematika/folderkombinatorika/contohpermutasiobjeksama-200h.png"
+                      class="kombinatorika-image14"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="kombinatorika-container27">
+                <div class="kombinatorika-container28">
+                  <h1 class="kombinatorika-text151">3. Kombinasi</h1>
+                  <span class="kombinatorika-text152">
+                    Kombinasi adalah cara memilih atau mengambil objek dari
+                    suatu kelompok di mana Urutan TIDAK PENTING. Kombinasi hanya
+                    peduli pada siapa (objek) yang terpilih, bukan di posisi
+                    mana ia diletakkan.
+                  </span>
+                  <span class="kombinatorika-text153">
+                    Kombinasi $n$ objek yang diambil $r$ pada satu waktuIni
+                    adalah jumlah cara untuk memilih $r$ objek dari total $n$
+                    objek yang tersedia, di mana urutan tidak menjadi
+                    pertimbangan.
+                  </span>
+                  <img
+                    alt="image"
+                    src="public/foldermatematika/folderkombinatorika/kombinasikombin-200h.png"
+                    class="kombinatorika-image15"
+                  />
+                  <span class="kombinatorika-text154">
+                    Contoh: Berapa banyak cara memilih 3 anggota komite dari 10
+                    orang? (Posisi anggota tidak dibedakan).
+                  </span>
+                  <img
+                    alt="image"
+                    src="public/foldermatematika/folderkombinatorika/contohkombinasikombin-200h.png"
+                    class="kombinatorika-image16"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="kombinatorika-container29">
+              <h1 class="kombinatorika-text155">Kunci untuk Membedakan</h1>
+              <img
+                alt="image"
+                src="public/foldermatematika/folderkombinatorika/tabelkunci-300h.png"
+                class="kombinatorika-image17"
+              />
+            </div>
+            <div class="kombinatorika-container30">
+              <h1 class="kombinatorika-text156">Contoh Soal</h1>
+              <span class="kombinatorika-text157">
+                <span>Soal 1 (Prinsip Perkalian)</span>
+                <br />
+                <span>
+                  Sebuah restoran menawarkan menu paket dengan pilihan sebagai
+                  berikut:
+                </span>
+                <br />
+                <br />
+                <span>Aperitif: 3 pilihan</span>
+                <br />
+                <br />
+                <span>Hidangan Utama: 4 pilihan</span>
+                <br />
+                <br />
+                <span>Dessert: 5 pilihan</span>
+                <br />
+                <br />
+                <span>
+                  Berapa banyak kombinasi menu paket berbeda yang bisa dipesan?
+                </span>
+              </span>
+              <span class="kombinatorika-text173">
+                <span>Soal 2 (Permutasi)</span>
+                <br />
+                <span>
+                  Sebanyak 6 orang finalis akan memperebutkan posisi Juara I,
+                  Juara II, dan Juara III dalam suatu lomba. Berapa banyak
+                  susunan juara berbeda yang mungkin terjadi?
+                </span>
+              </span>
+              <span class="kombinatorika-text177">
+                <span>Soal 3 (Kombinasi)</span>
+                <br />
+                <span>
+                  Sebuah klub sepak bola memiliki 15 pemain, di mana hanya 11
+                  pemain yang akan diturunkan dalam pertandingan. Berapa banyak
+                  cara pelatih dapat memilih 11 pemain untuk starting line-up?
+                </span>
+              </span>
+              <span class="kombinatorika-text181">
+                <span>Soal 4 (Permutasi dengan Pengulangan)</span>
+                <br />
+                <span>
+                  Berapa banyak kata berbeda yang dapat dibentuk dari semua
+                  huruf pada kata "MATEMATIKA"?
+                </span>
+              </span>
+              <span class="kombinatorika-text185">
+                <span>Soal 5 (Kombinasi dan Prinsip Perkalian)</span>
+                <br />
+                <span>
+                  Di sebuah toko terdapat 5 jenis kemeja, 3 jenis celana, dan 4
+                  jenis dasi. Seseorang ingin membeli 3 kemeja, 2 celana, dan 1
+                  dasi. Berapa banyak pilihan cara berbeda untuk memilih
+                  barang-barang tersebut?
+                </span>
+              </span>
+            </div>
+            <div class="kombinatorika-container31">
+              <h1 class="kombinatorika-text189">Pembahasan Soal</h1>
+              <div class="kombinatorika-container32">
+                <div class="kombinatorika-container33">
+                  <div class="kombinatorika-container34">
+                    <h1>Soal-1</h1>
+                    <span class="kombinatorika-text191">
+                      <span>
+                        Ini menggunakan Prinsip Perkalian karena setiap pilihan
+                        harus dilakukan secara berurutan.
+                      </span>
+                      <br />
+                      <br />
+                      <span>Aperitif: 3 cara</span>
+                      <br />
+                      <span>Hidangan Utama: 4 cara</span>
+                      <br />
+                      <span>Dessert: 5 cara</span>
+                      <br />
+                      <br />
+                      <span>
+                        Total Kombinasi = 3 x 4 x 5 = 60 kombinasi menu.
+                      </span>
+                    </span>
+                  </div>
+                </div>
+                <div class="kombinatorika-container35">
+                  <div class="kombinatorika-container36">
+                    <h1>Soal-2</h1>
+                    <span class="kombinatorika-text204">
+                      <span>
+                        Urutan PENTING Juara I tidak sama dengan Juara II, maka
+                        ini adalah Permutasi.
+                      </span>
+                      <br />
+                      <br />
+                      <span>n (total peserta) = 6</span>
+                      <br />
+                      <span>r (posisi yang dipilih) = 3</span>
+                    </span>
+                    <img
+                      alt="image"
+                      src="public/foldermatematika/folderkombinatorika/soallatihankombin-200h.png"
+                      class="kombinatorika-image18"
+                    />
+                    <span class="kombinatorika-text211">
+                      Terdapat 120 susunan juara berbeda yang mungkin terjadi.
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="kombinatorika-container37">
+                <div class="kombinatorika-container38">
+                  <div class="kombinatorika-container39">
+                    <h1 class="kombinatorika-text212">Soal-3</h1>
+                    <span class="kombinatorika-text213">
+                      <span>
+                        Urutan TIDAK PENTING (Memilih 11 pemain, tanpa
+                        membedakan posisi), maka ini adalah Kombinasi.
+                      </span>
+                      <br />
+                      <br />
+                      <span>n (total pemain) = 15</span>
+                      <br />
+                      <span>r (pemain yang dipilih) = 11</span>
+                    </span>
+                    <img
+                      alt="image"
+                      src="public/foldermatematika/folderkombinatorika/soallatihankombin2-200h.png"
+                      class="kombinatorika-image19"
+                    />
+                    <span class="kombinatorika-text220">
+                      Terdapat 1.365 cara berbeda untuk memilih 11 pemain.
+                    </span>
+                  </div>
+                </div>
+                <div class="kombinatorika-container40">
+                  <div class="kombinatorika-container41">
+                    <h1>Soal-4</h1>
+                    <span class="kombinatorika-text222">
+                      <span>Ini adalah Permutasi dengan Pengulangan.</span>
+                      <br />
+                      <span>Hitung total huruf: n = 10.</span>
+                      <br />
+                      <span>Hitung pengulangan setiap huruf:</span>
+                      <br />
+                      <br />
+                      <span>M: 2 kali (n1 = 2)</span>
+                      <br />
+                      <span>A: 3 kali (n2 = 3)</span>
+                      <br />
+                      <span>T: 2 kali (n3 = 2)</span>
+                      <br />
+                      <span>
+                        E, I, K: 1 kali (tidak perlu dimasukkan ke dalam
+                        penyebut)
+                      </span>
+                    </span>
+                    <img
+                      src="public/foldermatematika/folderkombinatorika/soallatihankombinre-200h.png"
+                      alt="image"
+                      class="kombinatorika-image20"
+                    />
+                    <span class="kombinatorika-text237">
+                      Terdapat 151.200 kata berbeda yang dapat dibentuk.
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <div class="kombinatorika-container42">
+                <div class="kombinatorika-container43">
+                  <div class="kombinatorika-container44">
+                    <h1>Soal-5</h1>
+                    <span class="kombinatorika-text239">
+                      Ini adalah gabungan antara Kombinasi (karena urutan
+                      pemilihan tidak penting) dan Prinsip Perkalian (untuk
+                      menggabungkan hasil dari setiap kategori barang).
+                    </span>
+                    <img
+                      alt="image"
+                      src="public/foldermatematika/folderkombinatorika/soallatihankombin4-600h.png"
+                      class="kombinatorika-image21"
+                    />
+                    <span class="kombinatorika-text240">
+                      Terdapat 1.365 cara berbeda untuk memilih 11 pemain.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <footer-wrapper class="footer-wrapper" rootclassname="footerundefined">
+          <!--Footer component-->
+          <footer
+            id=""
+            class="footer-footer1 thq-section-padding footerroot-class-name2"
+          >
+            <div class="footer-max-width thq-section-max-width">
+              <div class="footer-content">
+                <div class="footer-newsletter">
+                  <img
+                    alt="W7education Logo"
+                    src="public/LogoFolder/w7educationlogoshorted-1500h.png"
+                    class="footer-image1"
+                  />
+                  <span class="thq-body-small">
+                    Platform pembelajaran SMA komprehensif Anda. Kuasai
+                    Matematika, Fisika, Kimia, Biologi, dan Bahasa dengan
+                    website interaktif kami.
+                  </span>
+                  <div class="footer-actions">
+                    <span class="footer-content2 thq-body-small">
+                      <fragment class="kombinatorika-fragment32">
+                        <span class="kombinatorika-text251">
+                          Anda menyetujui Kebijakan Privasi kami dan memberikan
+                          persetujuan untuk menerima pembaruan dari perusahaan
+                          kami.
+                        </span>
+                      </fragment>
+                    </span>
+                  </div>
+                </div>
+                <div class="footer-links">
+                  <div class="footer-column1">
+                    <strong class="thq-body-large footer-column1-title">
+                      <fragment class="kombinatorika-fragment36">
+                        <span class="kombinatorika-text255">Quick Link</span>
+                      </fragment>
+                    </strong>
+                    <div class="footer-footer-links1">
+                      <a href="index.html" class="footer-link1 thq-body-small">
+                        <fragment class="kombinatorika-fragment22">
+                          <span class="kombinatorika-text241">Home</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="https://example.com"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        class="thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment23">
+                          <span class="kombinatorika-text242">About Us</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="https://example.com"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        class="thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment24">
+                          <span class="kombinatorika-text243">Contact</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="https://example.com"
+                        target="_blank"
+                        rel="noreferrer noopener"
+                        class="thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment25">
+                          <span class="kombinatorika-text244">Contribute</span>
+                        </fragment>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="footer-column2">
+                    <strong class="thq-body-large footer-column2-title">
+                      <fragment class="kombinatorika-fragment37">
+                        <span class="kombinatorika-text256">Subject</span>
+                      </fragment>
+                    </strong>
+                    <div class="footer-footer-links2">
+                      <a
+                        href="matematika.html"
+                        class="footer-link6 thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment26">
+                          <span class="kombinatorika-text245">Matematika</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="fisika.html"
+                        class="footer-link7 thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment27">
+                          <span class="kombinatorika-text246">Fisika</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="kimia.html"
+                        class="footer-link8 thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment28">
+                          <span class="kombinatorika-text247">Kimia</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="biologi.html"
+                        class="footer-link9 thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment29">
+                          <span class="kombinatorika-text248">Biologi</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="bahasaindonesia.html"
+                        class="footer-link101 thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment30">
+                          <span class="kombinatorika-text249">Indonesia</span>
+                        </fragment>
+                      </a>
+                      <a
+                        href="bahasainggris.html"
+                        class="footer-link102 thq-body-small"
+                      >
+                        <fragment class="kombinatorika-fragment31">
+                          <span class="kombinatorika-text250">Inggris</span>
+                        </fragment>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="footer-column3">
+                    <strong class="thq-body-large footer-social-link1-title">
+                      <fragment class="kombinatorika-fragment38">
+                        <span class="kombinatorika-text257">Follow Us</span>
+                      </fragment>
+                    </strong>
+                    <div class="footer-social-links">
+                      <div class="footer-link5">
+                        <a
+                          href="https://facebook.com"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          class="footer-link13"
+                        >
+                          <svg
+                            viewBox="0 0 877.7142857142857 1024"
+                            class="footer-icon1 thq-icon-small"
+                          >
+                            <path
+                              d="M713.143 73.143c90.857 0 164.571 73.714 164.571 164.571v548.571c0 90.857-73.714 164.571-164.571 164.571h-107.429v-340h113.714l17.143-132.571h-130.857v-84.571c0-38.286 10.286-64 65.714-64l69.714-0.571v-118.286c-12-1.714-53.714-5.143-101.714-5.143-101.143 0-170.857 61.714-170.857 174.857v97.714h-114.286v132.571h114.286v340h-304c-90.857 0-164.571-73.714-164.571-164.571v-548.571c0-90.857 73.714-164.571 164.571-164.571h548.571z"
+                            ></path>
+                          </svg>
+                        </a>
+                        <a
+                          href="https://facebook.com"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          class="footer-social-link1 thq-body-small"
+                        >
+                          Facebook
+                        </a>
+                      </div>
+                      <div class="footer-link14">
+                        <a
+                          href="https://www.instagram.com/spacezehn/"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          class="footer-link15"
+                        >
+                          <svg
+                            viewBox="0 0 877.7142857142857 1024"
+                            class="footer-icon3 thq-icon-small"
+                          >
+                            <path
+                              d="M585.143 512c0-80.571-65.714-146.286-146.286-146.286s-146.286 65.714-146.286 146.286 65.714 146.286 146.286 146.286 146.286-65.714 146.286-146.286zM664 512c0 124.571-100.571 225.143-225.143 225.143s-225.143-100.571-225.143-225.143 100.571-225.143 225.143-225.143 225.143 100.571 225.143 225.143zM725.714 277.714c0 29.143-23.429 52.571-52.571 52.571s-52.571-23.429-52.571-52.571 23.429-52.571 52.571-52.571 52.571 23.429 52.571 52.571zM438.857 152c-64 0-201.143-5.143-258.857 17.714-20 8-34.857 17.714-50.286 33.143s-25.143 30.286-33.143 50.286c-22.857 57.714-17.714 194.857-17.714 258.857s-5.143 201.143 17.714 258.857c8 20 17.714 34.857 33.143 50.286s30.286 25.143 50.286 33.143c57.714 22.857 194.857 17.714 258.857 17.714s201.143 5.143 258.857-17.714c20-8 34.857-17.714 50.286-33.143s25.143-30.286 33.143-50.286c22.857-57.714 17.714-194.857 17.714-258.857s5.143-201.143-17.714-258.857c-8-20-17.714-34.857-33.143-50.286s-30.286-25.143-50.286-33.143c-57.714-22.857-194.857-17.714-258.857-17.714zM877.714 512c0 60.571 0.571 120.571-2.857 181.143-3.429 70.286-19.429 132.571-70.857 184s-113.714 67.429-184 70.857c-60.571 3.429-120.571 2.857-181.143 2.857s-120.571 0.571-181.143-2.857c-70.286-3.429-132.571-19.429-184-70.857s-67.429-113.714-70.857-184c-3.429-60.571-2.857-120.571-2.857-181.143s-0.571-120.571 2.857-181.143c3.429-70.286 19.429-132.571 70.857-184s113.714-67.429 184-70.857c60.571-3.429 120.571-2.857 181.143-2.857s120.571-0.571 181.143 2.857c70.286 3.429 132.571 19.429 184 70.857s67.429 113.714 70.857 184c3.429 60.571 2.857 120.571 2.857 181.143z"
+                            ></path>
+                          </svg>
+                        </a>
+                        <a
+                          href="https://www.instagram.com/spacezehn/"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          class="footer-social-link2 thq-body-small"
+                        >
+                          Instagram
+                        </a>
+                      </div>
+                      <div class="footer-link16">
+                        <a
+                          href="https://youtube.com"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          class="footer-link17"
+                        >
+                          <svg
+                            viewBox="0 0 1024 1024"
+                            class="footer-icon5 thq-icon-small"
+                          >
+                            <path
+                              d="M406.286 644.571l276.571-142.857-276.571-144.571v287.429zM512 152c215.429 0 358.286 10.286 358.286 10.286 20 2.286 64 2.286 102.857 43.429 0 0 31.429 30.857 40.571 101.714 10.857 82.857 10.286 165.714 10.286 165.714v77.714s0.571 82.857-10.286 165.714c-9.143 70.286-40.571 101.714-40.571 101.714-38.857 40.571-82.857 40.571-102.857 42.857 0 0-142.857 10.857-358.286 10.857v0c-266.286-2.286-348-10.286-348-10.286-22.857-4-74.286-2.857-113.143-43.429 0 0-31.429-31.429-40.571-101.714-10.857-82.857-10.286-165.714-10.286-165.714v-77.714s-0.571-82.857 10.286-165.714c9.143-70.857 40.571-101.714 40.571-101.714 38.857-41.143 82.857-41.143 102.857-43.429 0 0 142.857-10.286 358.286-10.286v0z"
+                            ></path>
+                          </svg>
+                        </a>
+                        <a
+                          href="https://youtube.com"
+                          target="_blank"
+                          rel="noreferrer noopener"
+                          class="footer-social-link5 thq-body-small"
+                        >
+                          Youtube
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="footer-credits">
+                <div class="thq-divider-horizontal"></div>
+                <div class="footer-row">
+                  <span class="thq-body-small">
+                    <fragment class="kombinatorika-fragment33">
+                      <span class="kombinatorika-text252">
+                        © 2025 W7education
+                      </span>
+                    </fragment>
+                  </span>
+                  <div class="footer-footer-links3">
+                    <a href="index.html" class="footer-link11 thq-body-small">
+                      <fragment class="kombinatorika-fragment35">
+                        <span class="kombinatorika-text254">
+                          Privacy Policy
+                        </span>
+                      </fragment>
+                    </a>
+                    <a href="index.html" class="footer-link12 thq-body-small">
+                      <fragment class="kombinatorika-fragment34">
+                        <span class="kombinatorika-text253">
+                          Terms of Service
+                        </span>
+                      </fragment>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </footer>
+        </footer-wrapper>
+      </div>
+      <link
+        rel="canonical"
+        href="https://w7education.teleporthq.app/kombinatorika"
+      />
+    </div>
+    <script
+      defer=""
+      src="https://unpkg.com/@teleporthq/teleport-custom-scripts"
+    ></script>
+  </body>
+</html>

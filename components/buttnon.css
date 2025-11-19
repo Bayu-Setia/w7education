@@ -1,0 +1,63 @@
+.buttnon-container {
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  position: relative;
+  flex-wrap: wrap;
+  max-width: var(--dl-layout-size-maxwidth);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  transition: 0.3s;
+  border-width: 0px;
+  border-radius: var(--dl-layout-radius-cardradius);
+  justify-content: space-between;
+  background-color: var(--dl-color-w7education-color6);
+}
+ 
+.buttnon-container:hover {
+  background-color: var(--dl-color-w7education-color7);
+}
+ 
+.buttnon-container:active {
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.buttnon-text1 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+}
+ 
+.buttnon-icon1 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+}
+ 
+.buttnon-fragment {
+  display: contents;
+}
+ 
+.buttnon-text2 {
+  display: inline-block;
+}
+ 
+.buttnonroot-class-name {
+  width: auto;
+  align-self: stretch;
+}
+ 
+.buttnonroot-class-name1 {
+  width: auto;
+  align-self: stretch;
+}
+ 
+.buttnonroot-class-name2 {
+  width: auto;
+  max-width: var(--dl-layout-size-maxwidth);
+  align-self: stretch;
+}
+ 
+.buttnonroot-class-name3 {
+  width: auto;
+  max-width: var(--dl-layout-size-maxwidth);
+  align-self: stretch;
+}

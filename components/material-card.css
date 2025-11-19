@@ -1,0 +1,102 @@
+.material-card-container1 {
+  width: 100%;
+  height: auto;
+  display: flex;
+  position: relative;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.material-card-container2 {
+  flex: 0 0 auto;
+  width: var(--dl-layout-size-xxlarge);
+  height: var(--dl-layout-size-large);
+  display: flex;
+  padding: var(--dl-layout-space-oneandhalfunits);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  transition: 0.3s;
+  align-items: center;
+  border-width: 0px;
+  border-radius: var(--dl-layout-radius-cardradius);
+  flex-direction: row;
+  justify-content: center;
+  background-color: var(--dl-color-theme-neutral-light);
+}
+ 
+.material-card-container2:hover {
+  padding: var(--dl-layout-space-oneandhalfunits);
+  box-shadow: 5px 5px 10px 0.2px #d4d4d4;
+  background-color: var(--dl-color-w7education-color7);
+}
+ 
+.material-card-container2:active {
+  background-color: #51a49f;
+}
+ 
+.material-card-image {
+  width: 81px;
+  height: 81px;
+  object-fit: cover;
+}
+ 
+.material-card-container3 {
+  gap: var(--dl-layout-space-halfunit);
+  display: flex;
+  align-items: flex-start;
+  margin-left: var(--dl-layout-space-unit);
+  flex-direction: column;
+  justify-content: center;
+}
+ 
+.material-card-text1 {
+  font-size: 32px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 700;
+}
+ 
+.material-card-text2 {
+  font-size: 14px;
+  font-family: "League Spartan";
+}
+ 
+.material-card-fragment1 {
+  display: contents;
+}
+ 
+.material-card-text3 {
+  display: inline-block;
+}
+ 
+.material-card-fragment2 {
+  display: contents;
+}
+ 
+.material-card-text4 {
+  display: inline-block;
+}
+ 
+.material-cardroot-class-name {
+  width: auto;
+}
+ 
+.material-cardroot-class-name1 {
+  width: auto;
+}
+ 
+.material-cardroot-class-name2 {
+  width: auto;
+}
+ 
+.material-cardroot-class-name3 {
+  width: auto;
+}
+ 
+.material-cardroot-class-name4 {
+  width: auto;
+}
+ 
+.material-cardroot-class-name5 {
+  width: auto;
+}

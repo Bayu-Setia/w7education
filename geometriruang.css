@@ -1,0 +1,2052 @@
+.navbar-wrapper {
+  display: contents;
+}
+ 
+.navbar-container1 {
+  display: contents;
+}
+ 
+.navbar-navbar-interactive {
+  width: 100%;
+  display: flex;
+  padding: 0px;
+  align-items: center;
+  justify-content: space-between;
+}
+ 
+.navbar-navlink10 {
+  display: contents;
+}
+ 
+.navbar-image {
+  height: var(--dl-layout-size-small);
+  margin-left: 0px;
+  margin-bottom: 0px;
+  text-decoration: none;
+}
+ 
+.navbar-desktop-menu {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+}
+ 
+.navbar-links1 {
+  gap: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: flex-start;
+}
+ 
+.navbar-navlink11 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+  text-decoration: none;
+}
+ 
+.navbar-navlink11:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-navlink11:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-button1 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+}
+ 
+.navbar-button1:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-button1:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-button2 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+}
+ 
+.navbar-button2:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-button2:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-button3 {
+  height: 50px;
+  font-size: 20px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: var(--dl-layout-space-unit);
+  border-width: 0px;
+  border-radius: 0px;
+  margin-bottom: 0px;
+}
+ 
+.navbar-button3:hover {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  background-color: var(--dl-color-w7education-color1);
+}
+ 
+.navbar-button3:active {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  background-color: var(--dl-color-theme-primary2);
+}
+ 
+.navbar-burger-menu {
+  display: none;
+}
+ 
+.navbar-icon10 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+}
+ 
+.navbar-mobile-menu {
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100vh;
+  display: none;
+  padding: 32px;
+  z-index: 100;
+  position: absolute;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #fff;
+}
+ 
+.navbar-nav {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.navbar-top {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--dl-layout-space-threeunits);
+  justify-content: space-between;
+}
+ 
+.navbar-navlink12 {
+  display: contents;
+}
+ 
+.navbar-logo {
+  height: 2rem;
+  text-decoration: none;
+}
+ 
+.navbar-close-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.navbar-icon12 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+}
+ 
+.navbar-container2 {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: flex-start;
+}
+ 
+.navbar-links2 {
+  flex: 0 0 auto;
+  display: flex;
+  align-self: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.navbar-navlink13 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink14 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink15 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink16 {
+  text-decoration: none;
+}
+ 
+.navbar-links3 {
+  flex: 0 0 auto;
+  display: flex;
+  align-self: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.navbar-navlink17 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink18 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink19 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink20 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink21 {
+  text-decoration: none;
+}
+ 
+.navbar-navlink22 {
+  text-decoration: none;
+}
+ 
+.navbar-icon14 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+  margin-right: var(--dl-layout-space-twounits);
+  text-decoration: none;
+}
+ 
+.navbar-icon16 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+  margin-right: var(--dl-layout-space-twounits);
+  text-decoration: none;
+}
+ 
+.navbar-icon18 {
+  width: var(--dl-layout-size-xsmall);
+  height: var(--dl-layout-size-xsmall);
+  text-decoration: none;
+}
+ 
+.geometriruang-fragment14 {
+  display: contents;
+}
+ 
+.geometriruang-text14 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment12 {
+  display: contents;
+}
+ 
+.geometriruang-text12 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment11 {
+  display: contents;
+}
+ 
+.geometriruang-text11 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment10 {
+  display: contents;
+}
+ 
+.geometriruang-text10 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment15 {
+  display: contents;
+}
+ 
+.geometriruang-text15 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment13 {
+  display: contents;
+}
+ 
+.geometriruang-text13 {
+  display: inline-block;
+}
+ 
+
+ 
+
+ 
+
+ 
+@media(max-width: 767px) {
+  .navbar-navbar-interactive {
+    padding-left: var(--dl-layout-space-twounits);
+    padding-right: var(--dl-layout-space-twounits);
+  }
+  .navbar-desktop-menu {
+    display: none;
+  }
+  .navbar-burger-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .navbar-icon10 {
+    margin-left: var(--dl-layout-space-unit);
+  }
+  .navbar-container2 {
+    width: 100%;
+  }
+  .navbar-links2 {
+    gap: var(--dl-layout-space-unit);
+  }
+  .navbar-navlink14 {
+    margin-left: 0;
+  }
+  .navbar-navlink15 {
+    margin-left: 0;
+  }
+  .navbar-navlink16 {
+    margin-left: 0;
+  }
+  .navbar-links3 {
+    gap: var(--dl-layout-space-unit);
+  }
+  .navbar-navlink18 {
+    margin-left: 0;
+  }
+  .navbar-navlink19 {
+    margin-left: 0;
+  }
+  .navbar-navlink20 {
+    margin-left: 0;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .navbar-navbar-interactive {
+    padding: var(--dl-layout-space-unit);
+  }
+  .navbar-mobile-menu {
+    padding: 16px;
+  }
+  .navbar-container2 {
+    gap: var(--dl-layout-space-threeunits);
+    width: 100%;
+  }
+  .navbar-links2 {
+    gap: 1;
+    width: auto;
+    height: auto;
+  }
+  .navbar-links3 {
+    gap: 1;
+    width: auto;
+    height: auto;
+  }
+}
+
+.bellow-navbar-wrapper {
+  display: contents;
+}
+ 
+.bellow-navbar-container {
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  position: relative;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.bellow-navbar-navlink1 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink1:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink1:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink2 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink2:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink2:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink3 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink3:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink3:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink4 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink4:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink4:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink5 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink5:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink5:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.bellow-navbar-navlink6 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  font-size: 16px;
+  font-style: normal;
+  transition: 0s;
+  font-family: "League Spartan";
+  font-weight: 500;
+  padding-top: 3px;
+  border-width: 0px;
+  padding-left: var(--dl-layout-space-halfunit);
+  border-radius: 0px;
+  padding-right: var(--dl-layout-space-halfunit);
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: transparent;
+}
+ 
+.bellow-navbar-navlink6:hover {
+  background-color: var(--dl-color-w7education-color2);
+}
+ 
+.bellow-navbar-navlink6:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.geometriruang-fragment16 {
+  display: contents;
+}
+ 
+.geometriruang-text16 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment18 {
+  display: contents;
+}
+ 
+.geometriruang-text18 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment19 {
+  display: contents;
+}
+ 
+.geometriruang-text19 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment20 {
+  display: contents;
+}
+ 
+.geometriruang-text20 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment17 {
+  display: contents;
+}
+ 
+.geometriruang-text17 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment21 {
+  display: contents;
+}
+ 
+.geometriruang-text21 {
+  display: inline-block;
+}
+ 
+
+ 
+
+ 
+
+ 
+@media(max-width: 767px) {
+  .bellow-navbar-container {
+    display: none;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .bellow-navbar-container {
+    display: none;
+  }
+}
+
+.footer-wrapper {
+  display: contents;
+}
+ 
+.footer-footer1 {
+  width: 100%;
+  height: auto;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: center;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--dl-color-w7education-color7);
+}
+ 
+.footer-max-width {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-content {
+  gap: var(--dl-layout-space-fourunits);
+  width: 100%;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  border-radius: var(--dl-layout-radius-radius4);
+}
+ 
+.footer-newsletter {
+  gap: 24px;
+  width: 500px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-image1 {
+  height: 2rem;
+}
+ 
+.footer-actions {
+  gap: 16px;
+  width: 100%;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-content2 {
+  fill: var(--dl-color-theme-neutral-dark);
+  color: var(--dl-color-theme-neutral-dark);
+  height: auto;
+  font-size: 12px;
+  align-self: stretch;
+  font-style: Regular;
+  text-align: left;
+  font-family: "Roboto";
+  font-weight: 400;
+  line-height: 150%;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.footer-links {
+  gap: var(--dl-layout-space-twounits);
+  width: 100%;
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+ 
+.footer-column1 {
+  gap: var(--dl-layout-space-unit);
+  width: auto;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 300px;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-footer-links1 {
+  gap: var(--dl-layout-space-halfunit);
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-link1 {
+  text-decoration: none;
+}
+ 
+.footer-column2 {
+  gap: var(--dl-layout-space-unit);
+  width: auto;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 300px;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-footer-links2 {
+  gap: var(--dl-layout-space-halfunit);
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-link6 {
+  text-decoration: none;
+}
+ 
+.footer-link7 {
+  text-decoration: none;
+}
+ 
+.footer-link8 {
+  text-decoration: none;
+}
+ 
+.footer-link9 {
+  text-decoration: none;
+}
+ 
+.footer-link101 {
+  text-decoration: none;
+}
+ 
+.footer-link102 {
+  text-decoration: none;
+}
+ 
+.footer-column3 {
+  gap: var(--dl-layout-space-unit);
+  width: auto;
+  display: flex;
+  overflow: hidden;
+  flex-grow: 1;
+  max-width: 300px;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.footer-social-links {
+  gap: var(--dl-layout-space-halfunit);
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-link5 {
+  gap: 12px;
+  display: flex;
+  padding: 8px 0;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.footer-link13 {
+  display: contents;
+}
+ 
+.footer-icon1 {
+  text-decoration: none;
+}
+ 
+.footer-social-link1 {
+  text-decoration: none;
+}
+ 
+.footer-link14 {
+  gap: 12px;
+  display: flex;
+  padding: 8px 0;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.footer-link15 {
+  display: contents;
+}
+ 
+.footer-icon3 {
+  text-decoration: none;
+}
+ 
+.footer-social-link2 {
+  text-decoration: none;
+}
+ 
+.footer-link16 {
+  gap: 12px;
+  display: flex;
+  padding: 8px 0;
+  align-self: stretch;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.footer-link17 {
+  display: contents;
+}
+ 
+.footer-icon5 {
+  text-decoration: none;
+}
+ 
+.footer-social-link5 {
+  text-decoration: none;
+}
+ 
+.footer-credits {
+  gap: var(--dl-layout-space-twounits);
+  width: 100%;
+  display: flex;
+  align-self: stretch;
+  margin-top: var(--dl-layout-space-unit);
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.footer-row {
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+ 
+.footer-footer-links3 {
+  gap: 24px;
+  display: flex;
+  align-items: flex-start;
+}
+ 
+.footer-link11 {
+  text-decoration: none;
+}
+ 
+.footer-link12 {
+  text-decoration: none;
+}
+ 
+.geometriruang-fragment28 {
+  display: contents;
+}
+ 
+.geometriruang-text66 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment22 {
+  display: contents;
+}
+ 
+.geometriruang-text60 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment38 {
+  display: contents;
+}
+ 
+.geometriruang-text76 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment35 {
+  display: contents;
+}
+ 
+.geometriruang-text73 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment34 {
+  display: contents;
+}
+ 
+.geometriruang-text72 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment26 {
+  display: contents;
+}
+ 
+.geometriruang-text64 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment27 {
+  display: contents;
+}
+ 
+.geometriruang-text65 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment36 {
+  display: contents;
+}
+ 
+.geometriruang-text74 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment29 {
+  display: contents;
+}
+ 
+.geometriruang-text67 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment25 {
+  display: contents;
+}
+ 
+.geometriruang-text63 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment31 {
+  display: contents;
+}
+ 
+.geometriruang-text69 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment37 {
+  display: contents;
+}
+ 
+.geometriruang-text75 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment32 {
+  display: contents;
+}
+ 
+.geometriruang-text70 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment33 {
+  display: contents;
+}
+ 
+.geometriruang-text71 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment23 {
+  display: contents;
+}
+ 
+.geometriruang-text61 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment24 {
+  display: contents;
+}
+ 
+.geometriruang-text62 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment30 {
+  display: contents;
+}
+ 
+.geometriruang-text68 {
+  display: inline-block;
+}
+ 
+
+ 
+
+ 
+
+ 
+@media(max-width: 991px) {
+  .footer-newsletter {
+    width: 300px;
+  }
+}
+ 
+@media(max-width: 767px) {
+  .footer-content {
+    flex-direction: column;
+  }
+  .footer-newsletter {
+    width: 100%;
+  }
+  .footer-links {
+    width: 100%;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .footer-column1 {
+    align-items: center;
+  }
+  .footer-column1-title {
+    text-align: center;
+  }
+  .footer-footer-links1 {
+    align-self: center;
+  }
+  .footer-column2 {
+    align-items: center;
+  }
+  .footer-column2-title {
+    text-align: center;
+  }
+  .footer-footer-links2 {
+    align-self: center;
+  }
+  .footer-column3 {
+    align-items: center;
+  }
+  .footer-social-link1-title {
+    text-align: center;
+  }
+  .footer-social-links {
+    align-self: center;
+  }
+  .footer-row {
+    gap: var(--dl-layout-space-unit);
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .footer-actions {
+    width: 100%;
+  }
+  .footer-links {
+    flex-direction: column;
+  }
+  .footer-column1 {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-footer-links1 {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-column2 {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-footer-links2 {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-column3 {
+    width: 100%;
+    max-width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-social-links {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-credits {
+    gap: var(--dl-layout-space-unit);
+  }
+  .footer-row {
+    align-items: center;
+    justify-content: center;
+  }
+  .footer-footer-links3 {
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+.geometriruang-container10 {
+  width: 100%;
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.geometriruang-fragment10 {
+  display: contents;
+}
+ 
+.geometriruang-text10 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment11 {
+  display: contents;
+}
+ 
+.geometriruang-text11 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment12 {
+  display: contents;
+}
+ 
+.geometriruang-text12 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment13 {
+  display: contents;
+}
+ 
+.geometriruang-text13 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment14 {
+  display: contents;
+}
+ 
+.geometriruang-text14 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment15 {
+  display: contents;
+}
+ 
+.geometriruang-text15 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment16 {
+  display: contents;
+}
+ 
+.geometriruang-text16 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment17 {
+  display: contents;
+}
+ 
+.geometriruang-text17 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment18 {
+  display: contents;
+}
+ 
+.geometriruang-text18 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment19 {
+  display: contents;
+}
+ 
+.geometriruang-text19 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment20 {
+  display: contents;
+}
+ 
+.geometriruang-text20 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment21 {
+  display: contents;
+}
+ 
+.geometriruang-text21 {
+  display: inline-block;
+}
+ 
+.geometriruang-container11 {
+  flex: 0 0 auto;
+  display: none;
+  align-items: flex-start;
+}
+ 
+.geometriruang-navlink1 {
+  text-decoration: none;
+}
+ 
+.geometriruang-container12 {
+  flex: 0 0 auto;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  max-width: var(--dl-layout-size-maxwidth);
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+ 
+.geometriruang-container13 {
+  flex: 0 0 auto;
+  width: var(--dl-layout-size-xlarge);
+  display: flex;
+  flex-wrap: wrap;
+  align-self: stretch;
+  max-height: auto;
+  align-items: flex-start;
+  padding-top: var(--dl-layout-space-oneandhalfunits);
+  flex-direction: column;
+  padding-bottom: var(--dl-layout-space-oneandhalfunits);
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.geometriruang-container14 {
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.geometriruang-navlink2 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.geometriruang-navlink2:hover {
+  background-color: #12171a;
+}
+ 
+.geometriruang-navlink2:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.geometriruang-navlink3 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.geometriruang-navlink3:hover {
+  background-color: #12171a;
+}
+ 
+.geometriruang-navlink3:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.geometriruang-navlink4 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.geometriruang-navlink4:hover {
+  background-color: #12171a;
+}
+ 
+.geometriruang-navlink4:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.geometriruang-navlink5 {
+  fill: var(--dl-color-w7education-color3);
+  color: var(--dl-color-w7education-color3);
+  width: 100%;
+  transition: 0s;
+  padding-top: 0px;
+  border-width: 0px;
+  border-radius: 0px;
+  padding-bottom: 0px;
+  text-decoration: none;
+  background-color: var(--dl-color-w7education-color5);
+}
+ 
+.geometriruang-navlink5:hover {
+  background-color: #12171a;
+}
+ 
+.geometriruang-navlink5:active {
+  background-color: var(--dl-color-w7education-color8);
+}
+ 
+.geometriruang-container15 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 0 0 auto;
+  width: 84%;
+  height: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.geometriruang-text22 {
+  font-size: 48px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 700;
+}
+ 
+.geometriruang-container16 {
+  flex: 0 0 auto;
+  width: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: row;
+  justify-content: space-between;
+}
+ 
+.geometriruang-container17 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.geometriruang-container18 {
+  flex: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.geometriruang-text23 {
+  font-size: 32px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.geometriruang-text24 {
+  width: auto;
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-text26 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-image1 {
+  width: 421px;
+  height: 186px;
+  object-fit: cover;
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-container19 {
+  flex: 0 0 auto;
+  width: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: row;
+  justify-content: space-between;
+}
+ 
+.geometriruang-container20 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.geometriruang-container21 {
+  flex: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.geometriruang-text28 {
+  font-size: 32px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.geometriruang-text29 {
+  width: auto;
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-image2 {
+  width: 419px;
+  height: 193px;
+  object-fit: cover;
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-container22 {
+  flex: 0 0 auto;
+  width: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: row;
+  justify-content: space-between;
+}
+ 
+.geometriruang-container23 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.geometriruang-container24 {
+  flex: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.geometriruang-text30 {
+  font-size: 32px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.geometriruang-text31 {
+  width: auto;
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-text33 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-text36 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-image3 {
+  width: auto;
+  height: auto;
+  object-fit: cover;
+  margin-left: var(--dl-layout-space-oneandhalfunits);
+}
+ 
+.geometriruang-container25 {
+  flex: 0 0 auto;
+  width: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: row;
+  justify-content: space-between;
+}
+ 
+.geometriruang-container26 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.geometriruang-container27 {
+  flex: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.geometriruang-text38 {
+  font-size: 32px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.geometriruang-text39 {
+  width: auto;
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-image4 {
+  width: 448px;
+  height: 334px;
+  object-fit: cover;
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-container28 {
+  flex: 0 0 auto;
+  width: auto;
+  display: flex;
+  padding: var(--dl-layout-space-unit);
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: row;
+  justify-content: space-between;
+}
+ 
+.geometriruang-container29 {
+  flex: 1;
+  width: auto;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: space-between;
+  flex-direction: column;
+}
+ 
+.geometriruang-container30 {
+  flex: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+ 
+.geometriruang-text40 {
+  font-size: 32px;
+  font-style: normal;
+  font-family: "League Spartan";
+  font-weight: 500;
+}
+ 
+.geometriruang-text41 {
+  width: auto;
+  font-family: "League Spartan";
+  margin-left: var(--dl-layout-space-unit);
+}
+ 
+.geometriruang-image5 {
+  width: auto;
+  height: 630px;
+  object-fit: cover;
+}
+ 
+.geometriruang-container31 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  padding: var(--dl-layout-space-twounits);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  align-items: flex-start;
+  border-radius: var(--dl-layout-radius-inputradius);
+  flex-direction: column;
+  background-color: var(--dl-color-w7education-color7);
+}
+ 
+.geometriruang-text42 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-text43 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-text44 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-text47 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-container32 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  padding: var(--dl-layout-space-twounits);
+  box-shadow: 5px 5px 10px 0px #d4d4d4;
+  align-items: flex-start;
+  border-radius: var(--dl-layout-radius-inputradius);
+  flex-direction: column;
+  background-color: var(--dl-color-w7education-color3);
+}
+ 
+.geometriruang-text48 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-container33 {
+  flex: 0 0 auto;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+ 
+.geometriruang-container34 {
+  gap: var(--dl-layout-space-halfunit);
+  flex: 1;
+  width: auto;
+  display: flex;
+  align-items: flex-start;
+  margin-right: var(--dl-layout-space-unit);
+  flex-direction: column;
+}
+ 
+.geometriruang-text50 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-image6 {
+  width: 200px;
+  object-fit: cover;
+}
+ 
+.geometriruang-text51 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-text52 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-image7 {
+  width: 200px;
+  object-fit: cover;
+}
+ 
+.geometriruang-text53 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-container35 {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  margin-right: var(--dl-layout-space-unit);
+  flex-direction: column;
+}
+ 
+.geometriruang-text55 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-image8 {
+  width: 200px;
+  object-fit: cover;
+}
+ 
+.geometriruang-text56 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-container36 {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+}
+ 
+.geometriruang-text58 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-image9 {
+  width: 200px;
+  object-fit: cover;
+}
+ 
+.geometriruang-text59 {
+  font-family: "League Spartan";
+}
+ 
+.geometriruang-fragment22 {
+  display: contents;
+}
+ 
+.geometriruang-text60 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment23 {
+  display: contents;
+}
+ 
+.geometriruang-text61 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment24 {
+  display: contents;
+}
+ 
+.geometriruang-text62 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment25 {
+  display: contents;
+}
+ 
+.geometriruang-text63 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment26 {
+  display: contents;
+}
+ 
+.geometriruang-text64 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment27 {
+  display: contents;
+}
+ 
+.geometriruang-text65 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment28 {
+  display: contents;
+}
+ 
+.geometriruang-text66 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment29 {
+  display: contents;
+}
+ 
+.geometriruang-text67 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment30 {
+  display: contents;
+}
+ 
+.geometriruang-text68 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment31 {
+  display: contents;
+}
+ 
+.geometriruang-text69 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment32 {
+  display: contents;
+}
+ 
+.geometriruang-text70 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment33 {
+  display: contents;
+}
+ 
+.geometriruang-text71 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment34 {
+  display: contents;
+}
+ 
+.geometriruang-text72 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment35 {
+  display: contents;
+}
+ 
+.geometriruang-text73 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment36 {
+  display: contents;
+}
+ 
+.geometriruang-text74 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment37 {
+  display: contents;
+}
+ 
+.geometriruang-text75 {
+  display: inline-block;
+}
+ 
+.geometriruang-fragment38 {
+  display: contents;
+}
+ 
+.geometriruang-text76 {
+  display: inline-block;
+}
+ 
+.geometriruang-link {
+  display: contents;
+}
+ 
+.geometriruang-container37 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.geometriruang-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.geometriruang-text77 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
+ 
+@media(max-width: 991px) {
+  .geometriruang-text24 {
+    font-family: League Spartan;
+  }
+  .geometriruang-text29 {
+    font-family: League Spartan;
+  }
+  .geometriruang-text31 {
+    font-family: League Spartan;
+  }
+  .geometriruang-text39 {
+    font-family: League Spartan;
+  }
+  .geometriruang-container28 {
+    width: 100%;
+  }
+  .geometriruang-text41 {
+    font-family: League Spartan;
+  }
+  .geometriruang-image5 {
+    width: 50%;
+    height: 524px;
+  }
+}
+ 
+@media(max-width: 767px) {
+  .geometriruang-container11 {
+    width: 100%;
+    display: flex;
+    background-color: var(--dl-color-w7education-color5);
+  }
+  .geometriruang-navlink1 {
+    fill: var(--dl-color-w7education-color3);
+    color: var(--dl-color-w7education-color3);
+    font-style: normal;
+    font-family: League Spartan;
+    font-weight: 400;
+    padding-top: 4px;
+    border-width: 0px;
+    border-radius: 0px;
+    padding-bottom: 0px;
+    background-color: transparent;
+  }
+  .geometriruang-container13 {
+    display: none;
+  }
+  .geometriruang-container15 {
+    width: 100%;
+  }
+  .geometriruang-container28 {
+    flex-direction: column;
+  }
+  .geometriruang-image5 {
+    width: auto;
+  }
+  .geometriruang-container33 {
+    flex-direction: column;
+  }
+}
+ 
+@media(max-width: 479px) {
+  .geometriruang-container13 {
+    display: none;
+  }
+  .geometriruang-image3 {
+    width: 426px;
+    height: 155px;
+  }
+  .geometriruang-container28 {
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+  .geometriruang-container33 {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  .geometriruang-container34 {
+    flex-wrap: wrap;
+  }
+  .geometriruang-container35 {
+    flex-wrap: wrap;
+  }
+  .geometriruang-container36 {
+    flex-wrap: wrap;
+  }
+}
